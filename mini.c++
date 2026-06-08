@@ -22,7 +22,7 @@ int main(){
     return 0;
 }
 
-//Banking Management Systems
+// Banking Management Systems
 
 #include<iostream>
 using namespace std;
@@ -126,7 +126,7 @@ int main()
     }
 }
 
-//Ebilling System
+ //Ebilling System
 
 #include<iostream>
 using namespace std;
